@@ -1,0 +1,11 @@
+to start any python project, begin with initialization steps:
+- python -m venv venv (creates venv folder, similar to node_module)
+- venv\Scripts\activate (let's you enter in virtual environment (venv), now you can do any installation and exectuion)
+
+
+to create requirements.txt
+- pip freeze > requirements.txt (but don't commit entire file, as it's impossible to match every dependencies version so at max 4 libraries with their specific version can be installed)
+- pip install -r requirements.txt 
+
+to run code:
+- python -m uvicorn server:app --reload
